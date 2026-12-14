@@ -1,5 +1,5 @@
 {
-  "commit": "d395c523859c98a78303a355ca220588175d4287",
+  "commit": "f4dfcce9addddf36196846bd8361208441632fd0",
   "core": "0.71.0",
   "root": "Robert Blust",
   "rootId": "01a04c85-bc20-7849-9ec1-d877215d70b4",
@@ -21998,6 +21998,26 @@
       "path": "model/stored-items/chat-size.md"
     },
     {
+      "id": "01a27565-8396-7844-ae21-9a4c6e1b6624",
+      "address": "stored-items/chat-success",
+      "type": "stored-item",
+      "name": "chat-success",
+      "tagline": "Whether the visitor turned off the green success path on a flow's diagram.",
+      "fields": {
+        "id": "01a27565-8396-7844-ae21-9a4c6e1b6624",
+        "source": "Local",
+        "mechanism": "local-storage",
+        "necessity": "optional",
+        "duration": "Until the visitor clears it",
+        "surfaces": [
+          "chat.blust.ch chat"
+        ]
+      },
+      "sections": [],
+      "owner": null,
+      "path": "model/stored-items/chat-success.md"
+    },
+    {
       "id": "01a108dd-0bb2-7a6b-a92b-8c6de9602908",
       "address": "stored-items/lang",
       "type": "stored-item",
@@ -34758,6 +34778,18 @@
       "from": "01a1bfd6-9eaa-77d8-b4e8-3d0a588f049d",
       "to": "01a03d8e-dd00-7372-ac62-ba79f12bf81a",
       "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-8396-7844-ae21-9a4c6e1b6624",
+      "to": "01a03d8e-dd00-7372-ac62-ba79f12bf81a",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-8396-7844-ae21-9a4c6e1b6624",
+      "to": "01a0c9f6-44b8-757d-a3e5-7401751adee7",
+      "via": "surfaces",
       "attrs": {}
     }
   ],
