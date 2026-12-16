@@ -1,5 +1,5 @@
 {
-  "commit": "f4dfcce9addddf36196846bd8361208441632fd0",
+  "commit": "c941476b761ac634fea09369b4b417ec16c7b239",
   "core": "0.71.0",
   "root": "Robert Blust",
   "rootId": "01a04c85-bc20-7849-9ec1-d877215d70b4",
@@ -14541,6 +14541,81 @@
         "kind": "Community",
         "start": "2026-09-30",
         "end": "2026-09-30"
+      }
+    },
+    {
+      "id": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "address": "profiles/robert-blust/experiences/2026-blog-we-never-drew-a-single-diagram",
+      "type": "experience",
+      "name": "We never drew a single diagram",
+      "tagline": "CompanyGraph describes its own work as flows written as pages, and every BPMN diagram of them is drawn by code from those pages; the post tells how, and what the flow pack leaves out.",
+      "fields": {
+        "id": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+        "source": "Local",
+        "kind": "Community",
+        "start": "2026-12-14",
+        "end": "2026-12-14",
+        "url": "https://robertblust.substack.com/p/we-never-drew-a-single-diagram",
+        "capacity": "Author",
+        "skills": [
+          "Technical writing",
+          "Storytelling",
+          "Business process modeling (BPMN, DMN)"
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Achievements",
+          "text": "### Context\n\n- Told the flow pack's story for people who model processes: CompanyGraph's own work written as 22 flows of pages, a check that holds them, and the diagrams laid out and written as BPMN 2.0 files by the meta-model's code rather than drawn.\n\n### Ways of working\n\n- Claimed only what was measured or shown before it went out: on all 22 flows the reader under bpmn-js reported no warning and bpmnlint's recommended rules reported nothing, its rule on box sizes aside, with a broken file as the control that drew reports.\n- Said the pack is based on the BPMN 2.0 specification and nothing more, since the specification keeps \"compliant\" for software that meets its conformance clause, used the mark only as an adjective and closed with the Object Management Group's trademark line.\n- Credited the writing rules to Jakob Freund and Bernd Rücker's Real-Life BPMN and Camunda's best-practice pages, as the pack's own README does.\n\n### Results\n\n- Published on Substack with the diagram of Review a change, its success path in green, as the header, and sent readers to the talk's slide where the flows are drawn live and to the chat with the question already waiting.\n- Shared on LinkedIn with the Substack post as its card and the chat link in the first comment.",
+          "tables": []
+        },
+        {
+          "heading": "References",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "What",
+                "URL"
+              ],
+              "rows": [
+                [
+                  "The talk's slide, a flow drawn",
+                  "https://companygraph.io/talks/flow-pack/#14"
+                ],
+                [
+                  "Post on LinkedIn of Dec 15, 2026",
+                  "https://www.linkedin.com/feed/update/urn:li:share:7538472473206628353/"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "What",
+              "URL"
+            ],
+            "rows": [
+              [
+                "The talk's slide, a flow drawn",
+                "https://companygraph.io/talks/flow-pack/#14"
+              ],
+              [
+                "Post on LinkedIn of Dec 15, 2026",
+                "https://www.linkedin.com/feed/update/urn:li:share:7538472473206628353/"
+              ]
+            ]
+          }
+        }
+      ],
+      "owner": "01a03d9b-e108-7712-830f-6e315eeab5c9",
+      "path": "model/profiles/robert-blust/experiences/2026-blog-we-never-drew-a-single-diagram.md",
+      "stamp": {
+        "kind": "Community",
+        "start": "2026-12-14",
+        "end": "2026-12-14"
       }
     },
     {
@@ -34790,6 +34865,54 @@
       "from": "01a27565-8396-7844-ae21-9a4c6e1b6624",
       "to": "01a0c9f6-44b8-757d-a3e5-7401751adee7",
       "via": "surfaces",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a0b158-7700-72a4-b6a0-0e82b3128c77",
+      "via": "Achievements.Kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a0b158-7700-7486-89aa-fea53a6808ef",
+      "via": "Achievements.Kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a0b158-7700-7bd4-864e-18279f02efd6",
+      "via": "Achievements.Kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a0638c-9240-7ca2-a03b-09262d9aec18",
+      "via": "kind",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a043c7-35a0-79bf-bca2-165e293bcb1f",
+      "via": "skills",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a04556-7890-7c09-9c28-a5f593f4266b",
+      "via": "skills",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a080bd-3658-709d-8585-5b561d8a6156",
+      "via": "skills",
+      "attrs": {}
+    },
+    {
+      "from": "01a2782d-1f5c-719c-b3a3-a3be2604173f",
+      "to": "01a03d8e-dd00-7372-ac62-ba79f12bf81a",
+      "via": "source",
       "attrs": {}
     }
   ],
