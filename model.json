@@ -1,6 +1,6 @@
 {
-  "commit": "c941476b761ac634fea09369b4b417ec16c7b239",
-  "core": "0.71.0",
+  "commit": "0bc4e45d364a4be34ddd657a5c4fd62a9cf98b22",
+  "core": "0.77.0",
   "root": "Robert Blust",
   "rootId": "01a04c85-bc20-7849-9ec1-d877215d70b4",
   "types": [
@@ -12341,14 +12341,6 @@
               ],
               "rows": [
                 [
-                  "blust.ch",
-                  "https://blust.ch"
-                ],
-                [
-                  "GitHub",
-                  "https://github.com/robertblust"
-                ],
-                [
                   "LinkedIn",
                   "https://www.linkedin.com/in/robertblust/"
                 ],
@@ -12366,14 +12358,6 @@
               "URL"
             ],
             "rows": [
-              [
-                "blust.ch",
-                "https://blust.ch"
-              ],
-              [
-                "GitHub",
-                "https://github.com/robertblust"
-              ],
               [
                 "LinkedIn",
                 "https://www.linkedin.com/in/robertblust/"
