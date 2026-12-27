@@ -34,6 +34,6 @@
     "playwright": "^1.66.1"
   },
   "dependencies": {
-    "@companygraph/meta-model": "0.106.0"
+    "@companygraph/meta-model": "0.108.0"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "commit": "0bc4e45d364a4be34ddd657a5c4fd62a9cf98b22",
-  "core": "0.77.0",
+  "commit": "1716ef19f8a139b0d2c4660f7a3be613c51e18bb",
+  "core": "0.78.0",
   "root": "Robert Blust",
   "rootId": "01a04c85-bc20-7849-9ec1-d877215d70b4",
   "types": [
@@ -22460,7 +22460,6 @@
         "id": "01a1713f-93a4-77e2-ae7c-46e9dfe5e912",
         "source": "Local",
         "kind": "Deployment",
-        "owner": "Owner",
         "processor": "Google Cloud",
         "serves": [
           "Answering"
@@ -22540,6 +22539,38 @@
           }
         },
         {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Owner",
+                  "Robert Blust"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Owner",
+                "Robert Blust"
+              ]
+            ]
+          }
+        },
+        {
           "heading": "References",
           "text": "",
           "tables": [
@@ -22585,13 +22616,44 @@
         "id": "01a1bfd6-9eaa-77d8-b4e8-3d0a588f049d",
         "source": "Local",
         "kind": "SaaS",
-        "owner": "Owner",
         "processor": "GitHub",
         "serves": [
           "Answering"
         ]
       },
       "sections": [
+        {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Owner",
+                  "Robert Blust"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Owner",
+                "Robert Blust"
+              ]
+            ]
+          }
+        },
         {
           "heading": "References",
           "text": "",
@@ -22654,13 +22716,44 @@
         "id": "01a17189-1188-744a-8207-1f5d23f472d6",
         "source": "Local",
         "kind": "SaaS",
-        "owner": "Owner",
         "processor": "Google",
         "serves": [
           "Answering"
         ]
       },
       "sections": [
+        {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Owner",
+                  "Robert Blust"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Owner",
+                "Robert Blust"
+              ]
+            ]
+          }
+        },
         {
           "heading": "References",
           "text": "",
@@ -22723,13 +22816,44 @@
         "id": "01a1b754-5cd3-7663-803f-b96edfbc987c",
         "source": "Local",
         "kind": "SaaS",
-        "owner": "Owner",
         "processor": "Microsoft",
         "serves": [
           "Answering"
         ]
       },
       "sections": [
+        {
+          "heading": "Seats",
+          "text": "",
+          "tables": [
+            {
+              "caption": null,
+              "columns": [
+                "Seat",
+                "Held by"
+              ],
+              "rows": [
+                [
+                  "Owner",
+                  "Robert Blust"
+                ]
+              ]
+            }
+          ],
+          "table": {
+            "caption": null,
+            "columns": [
+              "Seat",
+              "Held by"
+            ],
+            "rows": [
+              [
+                "Owner",
+                "Robert Blust"
+              ]
+            ]
+          }
+        },
         {
           "heading": "References",
           "text": "",
@@ -34691,14 +34815,16 @@
     },
     {
       "from": "01a1713f-93a4-77e2-ae7c-46e9dfe5e912",
-      "to": "01a1713f-850d-7445-bc3b-c9601a117304",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a03d9b-e108-7712-830f-6e315eeab5c9"
+      }
     },
     {
       "from": "01a1713f-93a4-77e2-ae7c-46e9dfe5e912",
-      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
-      "via": "owner",
+      "to": "01a1713f-850d-7445-bc3b-c9601a117304",
+      "via": "kind",
       "attrs": {}
     },
     {
@@ -34733,14 +34859,16 @@
     },
     {
       "from": "01a17189-1188-744a-8207-1f5d23f472d6",
-      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a03d9b-e108-7712-830f-6e315eeab5c9"
+      }
     },
     {
       "from": "01a17189-1188-744a-8207-1f5d23f472d6",
-      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
-      "via": "owner",
+      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
+      "via": "kind",
       "attrs": {}
     },
     {
@@ -34769,14 +34897,16 @@
     },
     {
       "from": "01a1b754-5cd3-7663-803f-b96edfbc987c",
-      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a03d9b-e108-7712-830f-6e315eeab5c9"
+      }
     },
     {
       "from": "01a1b754-5cd3-7663-803f-b96edfbc987c",
-      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
-      "via": "owner",
+      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
+      "via": "kind",
       "attrs": {}
     },
     {
@@ -34811,14 +34941,16 @@
     },
     {
       "from": "01a1bfd6-9eaa-77d8-b4e8-3d0a588f049d",
-      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
-      "via": "kind",
-      "attrs": {}
+      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
+      "via": "Seats.Seat",
+      "attrs": {
+        "Held by": "01a03d9b-e108-7712-830f-6e315eeab5c9"
+      }
     },
     {
       "from": "01a1bfd6-9eaa-77d8-b4e8-3d0a588f049d",
-      "to": "01a0a6f1-f188-70b0-9317-126308ad1e41",
-      "via": "owner",
+      "to": "01a17189-02d5-7aeb-afe3-7073fad59e92",
+      "via": "kind",
       "attrs": {}
     },
     {
